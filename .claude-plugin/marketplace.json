@@ -1,0 +1,5 @@
+{
+  "name": "real-highlights",
+  "owner": { "name": "Daniel Gottbehüt" },
+  "plugins": [{ "name": "real-highlights", "source": "./" }]
+}

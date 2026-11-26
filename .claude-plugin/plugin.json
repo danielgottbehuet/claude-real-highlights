@@ -1,0 +1,7 @@
+{
+  "name": "real-highlights",
+  "version": "0.1.0",
+  "description": "Claude markiert die wichtigsten Passagen seiner Antworten mit echt wirkenden Textmarker-Strichen (RealMarker-Engine).",
+  "author": { "name": "Daniel Gottbehüt" },
+  "license": "MIT"
+}
